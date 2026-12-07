@@ -11,6 +11,5 @@ Siber güvenlik temelleri, ağ yapıları, sistem yönetimi, saldırı/savunma y
 ## Web Güvenliği
 * **Modern Web ve OWASP Top 10:** [01-modern-web-ve-owasp-top-10.md](./web-guvenligi/01-modern-web-ve-owasp-top-10.md)
 * **Web Keşif, Dizin Tarama ve Burp Suite:** [02-web-kesif-dizin-tarama-ve-burp-suite.md](./web-guvenligi/02-web-kesif-dizin-tarama-ve-burp-suite.md)
-```[cite: 7]
 
-`README.md` içinde düzenleme moduna girip mevcut içeriğin yerine bunu yapıştırarak **Commit changes** ile kaydedebilirsin. İstersen `web-guvenligi/` klasöründeki o iki notun tam metnini de hemen alt alta vereyim ki tek seferde açıp ekleyebilesin kanka?
+
