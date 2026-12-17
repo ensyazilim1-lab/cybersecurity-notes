@@ -12,4 +12,4 @@ Siber güvenlik temelleri, ağ yapıları, sistem yönetimi, web güvenliği, sa
 * **Web Keşif, Dizin Tarama ve Burp Suite:** [06-web-kesif-dizin-tarama-ve-burp-suite.md](./a-dan-z-ye-siber-guvenlik/06-web-kesif-dizin-tarama-ve-burp-suite.md)
 * **Cross-site Scripting (XSS):** [07-cross-site-scripting-xss.md](./a-dan-z-ye-siber-guvenlik/07-cross-site-scripting-xss.md)
 * **SQL Injection ve SQLMap:** [08-sql-injection-ve-sqlmap.md](./a-dan-z-ye-siber-guvenlik/08-sql-injection-ve-sqlmap.md)
-* ** Linux Terminal Temelleri:** [00-linux-terminal-temelleri.md](./a-dan-z-ye-siber-guvenlik/00-linux-terminal-temelleri.md)
+
